@@ -1,0 +1,92 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# mypy, pytype, pyre
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ---- Node / TypeScript ----
+node_modules/
+*.tsbuildinfo
+dist/
+build/
+tmp/
+temp/
+
+# Yarn / npm logs
+yarn-error.log
+yarn-debug.log*
+npm-debug.log*
+
+# ---- IDE / OS Files ----
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ---- Misc ----
+# dotenv
+.env
+.env.*  
+!.env.example
